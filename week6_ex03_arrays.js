@@ -1,0 +1,10 @@
+let colors = [];
+colors.push("black");
+colors.push("white");
+colors.push("brown");
+let numbers = [1, 2, 3, 4, 5];
+colors.pop();
+colors.unshift("red");
+console.log("The length of colors is: " + colors.length);
+//console.log(colors);
+console.log("The length of numbers is: " + numbers.length);
